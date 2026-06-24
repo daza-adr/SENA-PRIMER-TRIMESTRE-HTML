@@ -1,0 +1,180 @@
+<section>
+        <main>
+        <p>Somos una pequeña empresa que se dedica a crear y vender productos tecnológicos con una tecnología avanzada, que implementa <strong>IA</strong> y muchas más tecnologías <em>con el objetivo de que todas las personas puedan usar mejor sus dispositivos sin problema alguno </em>, hoy tremos un nuevo computador, a un precio muy accequible que implementa todo lo anterior comentado.</p>
+        
+        <img src="../contenido multimedia/mejores-portatiles_1.jpg" alt="imagen computador" width=600px" height="400px">    
+
+        <h3>Beneficios de la computadora</h3>
+        <ul>
+            <li>IA implementada</li>
+            <li>Alto rendimiento para videojuegos</li>
+            <li>Componentes de alta calidad</li>
+            <li>Bateria con gran capacidad, ¡Nunca te dejara tirado!</li>
+            <li>Comodo de transportar, por su liviano peso y poco espacio</li>
+        </ul>
+        <video width="640" height="360" controls>
+            <source src="../contenido multimedia/videoplayback.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+        </main>
+        <h2>¡Otras buenas opciones que manejamos!</h2>
+        <table border="1">
+            <tr>
+                <th>Marca</th>
+                <th>Modelo</th>
+                <th>Procesador</th>
+                <th>IA Incorporada</th>
+                <th>Características Destacadas</th>
+            </tr>
+
+            <tr>
+                <td>Apple</td>
+                <td>MacBook Pro M4</td>
+                <td>Apple M4 Pro</td>
+                <td>Sí</td>
+                <td>Neural Engine, alto rendimiento y eficiencia energética</td>
+            </tr>
+
+            <tr>
+                <td>Microsoft</td>
+                <td>Surface Laptop 7</td>
+                <td>Snapdragon X Elite</td>
+                <td>Sí</td>
+                <td>Copilot+, traducción y generación de contenido con IA</td>
+            </tr>
+
+            <tr>
+                <td>Dell</td>
+                <td>XPS 16 AI</td>
+                <td>Intel Core Ultra 9</td>
+                <td>Sí</td>
+                <td>NPU dedicada para tareas de inteligencia artificial</td>
+            </tr>
+
+            <tr>
+                <td>HP</td>
+                <td>OmniBook X AI</td>
+                <td>Snapdragon X Elite</td>
+                <td>Sí</td>
+                <td>Asistente inteligente y gran autonomía de batería</td>
+            </tr>
+
+            <tr>
+                <td>Lenovo</td>
+                <td>Yoga Pro 9i</td>
+                <td>Intel Core Ultra 7</td>
+                <td>Sí</td>
+                <td>Optimización automática de rendimiento mediante IA</td>
+            </tr>
+
+            <tr>
+                <td>ASUS</td>
+                <td>Zenbook S 16</td>
+                <td>AMD Ryzen AI 9</td>
+                <td>Sí</td>
+        <td>Motor Ryzen AI y pantalla OLED avanzada</td>
+            </tr>
+
+            <tr>
+                <td>Acer</td>
+                <td>Swift AI 14</td>
+                <td>Intel Core Ultra 7</td>
+                <td>Sí</td>
+                <td>Mejoras inteligentes para videollamadas y productividad</td>
+            </tr>
+
+            <tr>
+                <td>MSI</td>
+                <td>Prestige AI Evo</td>
+                <td>Intel Core Ultra 9</td>
+                <td>Sí</td>
+                <td>Funciones de IA para creación de contenido</td>
+            </tr>
+
+            <tr>
+                <td>Samsung</td>
+                <td>Galaxy Book5 Pro</td>
+                <td>Intel Core Ultra 7</td>
+                <td>Sí</td>
+                <td>Integración con Galaxy AI y ecosistema Samsung</td>
+            </tr>
+
+            <tr>
+                <td>Razer</td>
+                <td>Blade 16 AI</td>
+                <td>AMD Ryzen AI 9</td>
+                <td>Sí</td>
+                <td>Potencia para gaming e inteligencia artificial</td>
+            </tr>
+
+            <tr>
+                <td>LG</td>
+                <td>Gram Pro AI</td>
+                <td>Intel Core Ultra 7</td>
+                <td>Sí</td>
+                <td>Diseño ultraligero y herramientas inteligentes</td>
+            </tr>
+
+            <tr>
+                <td>Huawei</td>
+                <td>MateBook X Pro AI</td>
+                <td>Intel Core Ultra 9</td>
+                <td>Sí</td>
+                <td>Asistencia inteligente y pantalla de alta resolución</td>
+            </tr>
+        </table>
+
+        <h2>¿Donde estamos?</h2>
+        
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.7308868409978!2d-75.54831492595554!3d6.299050225732896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e442f48af172861%3A0xa55e5f2cde5240f2!2sCl.%20110%20%23%2038-13%2C%20Santo%20Domingo%20Savio%20I%2C%20Medell%C3%ADn%2C%20Popular%2C%20Medell%C3%ADn%2C%20Antioquia!5e0!3m2!1ses-419!2sco!4v1780278404946!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <h3>¡Registrate ya en nuestra pagina para obtener un descuento del 30%!</h3>
+
+        <form>
+            <label for="name">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo">
+
+            <label for="numero">Numero:</label>
+            <input type="number" id="numero" name="numero">
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="4" cols="30"></textarea>
+
+            <input type="submit" value="enviar">
+        </form>
+    </section>
+
+    <main class="mainProductoNuevo">
+            <h1 class="tituloProducto"></h1>
+            <div class="mainProductoNuevoIzq">
+                <div class="mainProductoNuevoIzqInfo">
+                    <h2 class="titutoProductoNuevo">Acer Laptop Gaming Nitro V 15 Modelo 2024 Ryzen 5-7535HS | Nvidia GeForce RTX 3050 | 6 Núcleos | 8GB | 512GB SSD | Panel IPS de 15.6" FHD</h2>
+                    <p class="textoProductoNuevo">
+                        computadora de alto rendimiento con IA incorporada, buena para videojuegos o para trabajar cuando lo necesites. 
+                    </p>
+                </div>
+                <button class="btnInformacionCompra">Informacion de compra</button>
+            </div>
+            <div class="mainProductoNuevoDer">
+                <div class="slider">
+                    <div class="slider-track">
+                        <img src="../contenido multimedia/izquierda.jpg" alt="Imagen 1">
+                        <img src="../contenido multimedia/medio.jpg" alt="Imagen 2">
+                        <img src="../contenido multimedia/derecha.jpg" alt="Imagen 3">
+                    </div>
+                </div>
+            </div>
+    </main>
+
+    <div class="quienesSomos">
+        <h1 class="tituloEmpresa">DAZA TECNOLOGY'S</h1>
+        <h3 class="tituloObjetivo">Venta e implementacion de IA en dispositivos tecnologicos</h3>
+        <h2 class="quienesSomosTitulo">¿Quienes somos?</h2>
+        <div class="parrafo">
+            <p class="quienesSomosParrafo">Somos una empresa dedicada a la <strong>implementacion de IA </strong> en diferentes dispositivos, ya sean moviles, computadoras y hasta relojes inteligentes, con la intencion de mejorar la facilidad a la hora de manejar este tipo de dispositvos, <em>que no para todas las personas es facil usar los dispositivos tecnologicos de hoy en dia</em></p>
+        </div>
+        <img src="../contenido multimedia/imagenEmpresa.png" alt="" class="imagenEmpresa">
+    </div>

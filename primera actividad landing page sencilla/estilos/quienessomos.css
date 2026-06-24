@@ -1,0 +1,252 @@
+.sectionPrincipal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quienesSomos{
+    height: auto;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    gap: 100px;
+}
+
+.imagenFondo{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/contenido\ multimedia/mantenimiento-de-computadoras-que-es-el-hardware-1024x597.jpg);
+    background-position: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.fondoColor{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.63);
+}
+
+.info{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.infIzqParrafo1{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.infIzqParrafo2{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px 50px ;
+}
+
+.mision_vision{
+    width: 70%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mision{
+    width: 50%;
+    height: 100%;
+    background-color: #09000F;
+    position: relative;
+    overflow: hidden;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, .5);
+}
+
+.frente{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-color: linear-gradient(
+        135deg,
+        #1B002B,
+        #09000F
+    );
+    cursor: pointer;
+    transition: .5s;
+}
+
+.frente h2{
+    font-size: 45px;
+    letter-spacing: 2px;
+}
+
+
+.detras{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    transform: translateY(120%);
+    transition: .5s;
+}
+
+.vision{
+    width: 50%;
+    height: 100%;
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 10px;
+}
+
+.visionDetras{
+    background-color: #09000F;
+}
+.mision:hover .frente{
+    transform: translateY(-120%);
+}
+
+.mision:hover .detras{
+    transform: translateY(0);
+}
+
+.vision:hover .frente{
+    transform: translateY(-120%);
+}
+
+.vision:hover .detras{
+    transform: translateY(0);
+}
+
+.detras{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.misionDetras p{
+    color: #09000F;
+}
+
+.vision h2{
+    color: #09000F;
+}
+
+.pilares{
+    width: 90%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.pilaresTitulo{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #09000F;
+}
+
+.tarjetas{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.tarjeta{
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #09000F;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    transition: .4s;
+}
+
+.tarjetaFrente{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    background:#09000F;
+    transition: .5s;
+}
+
+.icono{
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.tarjetaTitulo{
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.tarjetaDetras{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    transform: translateX(100%);
+    transition: .5s;
+}
+
+.tarjeta:hover .tarjetaFrente{
+    transform: translateX(-100%);
+}
+
+.tarjeta:hover .tarjetaDetras{
+    transform: translateX(0);
+}
+
+.tarjeta:hover{
+    box-shadow: 0 0 25px #09000F;
+}
+
+.tarjetaParrafo{
+    color: #09000F;
+    font-size: 20px;
+    font-weight: 600;
+}
